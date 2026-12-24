@@ -1,0 +1,19 @@
+{
+	"manifest": 1,
+	"slug": "mollie-gateway",
+	"name": "Mollie",
+	"version": "1.0.1",
+	"description": "Take payments with Mollie: cards, iDEAL, Bancontact, SEPA, Klarna, PayPal and more, on Mollie's own payment page.",
+	"author": "ZestCart",
+	"author_url": "https://zestcart.io",
+	"text_domain": "mollie-gateway",
+	"requires": {
+		"zestcart": "0.1",
+		"php": "8.1",
+		"wp": "6.7"
+	},
+	"bootstrap": "src/bootstrap.php",
+	"permissions": [
+		"payments"
+	]
+}

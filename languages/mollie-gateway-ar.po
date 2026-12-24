@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mollie 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: mollie-gateway\n"
+
+#. Plugin Name of the plugin
+#: mollie-gateway.php
+msgid "ZestCart Mollie"
+msgstr "ZestCart Mollie"
+
+#. Description of the plugin
+#: mollie-gateway.php
+msgid "Take payments with Mollie (cards, iDEAL, Bancontact, SEPA, Klarna, PayPal and more) in ZestCart."
+msgstr "استقبل المدفوعات عبر Mollie (البطاقات وiDEAL وBancontact وSEPA وKlarna وPayPal وغيرها) في ZestCart."
+
+#. Author of the plugin
+#: mollie-gateway.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#: src/class-mollie-gateway.php:46
+#: src/manifest-strings.php:10
+msgid "Mollie"
+msgstr "Mollie"
+
+#: src/class-mollie-gateway.php:53
+msgid "Pay by card, iDEAL, Bancontact, SEPA, Klarna and more on Mollie’s secure page."
+msgstr "ادفع بالبطاقة أو iDEAL أو Bancontact أو SEPA أو Klarna وغيرها على صفحة Mollie الآمنة."
+
+#: src/class-mollie-gateway.php:65
+msgid "API key"
+msgstr "مفتاح API"
+
+#: src/class-mollie-gateway.php:67
+msgid "Mollie dashboard → Developers → API keys. Starts with test_ for testing or live_ for real payments."
+msgstr "لوحة Mollie ← Developers ← API keys. يبدأ بـ test_ للاختبار أو live_ للمدفوعات الحقيقية."
+
+#: src/class-mollie-gateway.php:71
+msgid "Webhook secret"
+msgstr "سرّ الويب هوك"
+
+#: src/class-mollie-gateway.php:72
+msgid "Optional but recommended. Mollie sends no signature of its own, so this add-on puts a secret in the webhook URL and refuses calls without it. Copy the webhook URL below, add ?secret= to it, and paste that same secret here."
+msgstr "اختياري لكنه مستحسن. لا يرسل Mollie توقيعًا خاصًا، لذا تضع هذه الإضافة سرًّا في رابط الويب هوك وترفض الطلبات من دونه. انسخ رابط الويب هوك أدناه وأضف إليه ?secret= ثم الصق السرّ نفسه هنا."
+
+#: src/class-mollie-gateway.php:76
+msgid "Payment methods"
+msgstr "طرق الدفع"
+
+#: src/class-mollie-gateway.php:77
+msgid "Comma-separated Mollie method IDs to offer, e.g. ideal,creditcard,bancontact. Leave blank to let Mollie show everything enabled on your account."
+msgstr "معرّفات طرق Mollie المعروضة مفصولة بفواصل، مثل ideal,creditcard,bancontact. اتركه فارغًا ليعرض Mollie كل ما هو مفعّل في حسابك."
+
+#: src/class-mollie-gateway.php:82
+msgid "Payment page language"
+msgstr "لغة صفحة الدفع"
+
+#: src/class-mollie-gateway.php:85
+msgid "Let Mollie decide from the shopper’s browser"
+msgstr "دع Mollie يحدّدها من متصفح المتسوّق"
+
+#: src/class-mollie-gateway.php:86
+msgid "English"
+msgstr "الإنجليزية"
+
+#: src/class-mollie-gateway.php:87
+msgid "Dutch"
+msgstr "الهولندية"
+
+#: src/class-mollie-gateway.php:88
+msgid "German"
+msgstr "الألمانية"
+
+#: src/class-mollie-gateway.php:89
+msgid "French"
+msgstr "الفرنسية"
+
+#: src/class-mollie-gateway.php:90
+msgid "Spanish"
+msgstr "الإسبانية"
+
+#: src/class-mollie-gateway.php:91
+msgid "Italian"
+msgstr "الإيطالية"
+
+#: src/class-mollie-gateway.php:92
+msgid "Portuguese"
+msgstr "البرتغالية"
+
+#: src/class-mollie-gateway.php:93
+msgid "Polish"
+msgstr "البولندية"
+
+#: src/class-mollie-gateway.php:94
+msgid "Swedish"
+msgstr "السويدية"
+
+#: src/class-mollie-gateway.php:95
+msgid "Danish"
+msgstr "الدنماركية"
+
+#: src/class-mollie-gateway.php:96
+msgid "Norwegian"
+msgstr "النرويجية"
+
+#: src/class-mollie-gateway.php:97
+msgid "Finnish"
+msgstr "الفنلندية"
+
+#: src/class-mollie-gateway.php:129
+msgid "This doesn’t look like a Mollie API key. It starts with test_ or live_."
+msgstr "لا يبدو هذا مفتاح API من Mollie. يبدأ بـ test_ أو live_."
+
+#. translators: 1: order number, 2: store name.
+#: src/class-mollie-gateway.php:149
+#, php-format
+msgid "Order #%1$s – %2$s"
+msgstr "الطلب رقم %1$s – %2$s"
+
+#. translators: %s: Mollie error.
+#: src/class-mollie-gateway.php:185
+#, php-format
+msgid "Mollie couldn’t start the payment: %s"
+msgstr "تعذّر على Mollie بدء الدفع: %s"
+
+#: src/class-mollie-gateway.php:186
+msgid "We couldn’t start the Mollie payment. You haven’t been charged. Please try again."
+msgstr "تعذّر علينا بدء الدفع عبر Mollie. لم يُخصم منك أي مبلغ. يُرجى المحاولة مجددًا."
+
+#: src/class-mollie-gateway.php:198
+msgid "Mollie created a payment but returned no payment page."
+msgstr "أنشأ Mollie عملية دفع لكنه لم يُرجع صفحة دفع."
+
+#: src/class-mollie-gateway.php:199
+msgid "We couldn’t open the Mollie payment page. You haven’t been charged."
+msgstr "تعذّر علينا فتح صفحة الدفع في Mollie. لم يُخصم منك أي مبلغ."
+
+#. translators: %s: Mollie payment ID.
+#: src/class-mollie-gateway.php:206
+#, php-format
+msgid "Sent to Mollie (payment %s)."
+msgstr "أُرسل إلى Mollie (الدفعة %s)."
+
+#: src/class-mollie-gateway.php:274
+msgid "This order has no Mollie payment to refund."
+msgstr "لا توجد دفعة Mollie لاستردادها في هذا الطلب."
+
+#. translators: %s: Mollie error.
+#: src/class-mollie-gateway.php:291
+#, php-format
+msgid "Mollie refused the refund: %s"
+msgstr "رفض Mollie الاسترداد: %s"
+
+#: src/class-mollie-gateway.php:319
+msgid "There is no saved Mollie mandate for this subscription."
+msgstr "لا يوجد تفويض Mollie محفوظ لهذا الاشتراك."
+
+#. translators: %s: order number.
+#: src/class-mollie-gateway.php:332
+#, php-format
+msgid "Renewal order #%s"
+msgstr "طلب التجديد رقم %s"
+
+#: src/class-mollie-gateway.php:348
+msgid "We couldn’t reach Mollie."
+msgstr "تعذّر الاتصال بـ Mollie."
+
+#: src/class-mollie-gateway.php:380
+msgid "Mollie couldn’t charge the saved payment method."
+msgstr "تعذّر على Mollie الخصم من طريقة الدفع المحفوظة."
+
+#: src/class-mollie-gateway.php:390
+msgid "Mollie refused the renewal charge."
+msgstr "رفض Mollie خصم التجديد."
+
+#. translators: %s: Mollie status.
+#: src/class-mollie-gateway.php:433
+#, php-format
+msgid "Mollie reports the payment %s."
+msgstr "يفيد Mollie بأن حالة الدفعة: %s."
+
+#: src/class-mollie-gateway.php:442
+msgid "Mollie declined the renewal charge."
+msgstr "رفض Mollie خصم التجديد."
+
+#: src/class-mollie-gateway.php:459
+msgid "Mollie returned no mandate for this payment; renewals will be paid by link."
+msgstr "لم يُرجع Mollie تفويضًا لهذه الدفعة؛ ستُدفع التجديدات عبر رابط."
+
+#: src/class-mollie-gateway.php:463
+msgid "Saved Mollie mandate"
+msgstr "تفويض Mollie محفوظ"
+
+#. translators: 1: account holder, 2: masked account.
+#: src/class-mollie-gateway.php:469
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#. translators: %s: Mollie error.
+#: src/class-mollie-gateway.php:532
+#, php-format
+msgid "Couldn’t create a Mollie customer to save the payment method (%s); renewals will be paid by link."
+msgstr "تعذّر إنشاء عميل في Mollie لحفظ طريقة الدفع (%s)؛ ستُدفع التجديدات عبر رابط."
+
+#: src/manifest-strings.php:11
+msgid "Take payments with Mollie: cards, iDEAL, Bancontact, SEPA, Klarna, PayPal and more, on Mollie's own payment page."
+msgstr "استقبل المدفوعات عبر Mollie: البطاقات وiDEAL وBancontact وSEPA وKlarna وPayPal وغيرها، على صفحة الدفع الخاصة بـ Mollie."

@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mollie 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: mollie-gateway\n"
+
+#. Plugin Name of the plugin
+#: mollie-gateway.php
+msgid "ZestCart Mollie"
+msgstr "ZestCart Mollie"
+
+#. Description of the plugin
+#: mollie-gateway.php
+msgid "Take payments with Mollie (cards, iDEAL, Bancontact, SEPA, Klarna, PayPal and more) in ZestCart."
+msgstr "Принимайте платежи через Mollie (карты, iDEAL, Bancontact, SEPA, Klarna, PayPal и другие) в ZestCart."
+
+#. Author of the plugin
+#: mollie-gateway.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#: src/class-mollie-gateway.php:46
+#: src/manifest-strings.php:10
+msgid "Mollie"
+msgstr "Mollie"
+
+#: src/class-mollie-gateway.php:53
+msgid "Pay by card, iDEAL, Bancontact, SEPA, Klarna and more on Mollie’s secure page."
+msgstr "Оплата картой, iDEAL, Bancontact, SEPA, Klarna и другими способами на защищённой странице Mollie."
+
+#: src/class-mollie-gateway.php:65
+msgid "API key"
+msgstr "API-ключ"
+
+#: src/class-mollie-gateway.php:67
+msgid "Mollie dashboard → Developers → API keys. Starts with test_ for testing or live_ for real payments."
+msgstr "Панель Mollie → Developers → API keys. Начинается с test_ для тестов или live_ для реальных платежей."
+
+#: src/class-mollie-gateway.php:71
+msgid "Webhook secret"
+msgstr "Секрет вебхука"
+
+#: src/class-mollie-gateway.php:72
+msgid "Optional but recommended. Mollie sends no signature of its own, so this add-on puts a secret in the webhook URL and refuses calls without it. Copy the webhook URL below, add ?secret= to it, and paste that same secret here."
+msgstr "Необязательно, но рекомендуется. Mollie не присылает собственной подписи, поэтому дополнение добавляет секрет в URL вебхука и отклоняет вызовы без него. Скопируйте URL вебхука ниже, добавьте к нему ?secret= и вставьте тот же секрет сюда."
+
+#: src/class-mollie-gateway.php:76
+msgid "Payment methods"
+msgstr "Способы оплаты"
+
+#: src/class-mollie-gateway.php:77
+msgid "Comma-separated Mollie method IDs to offer, e.g. ideal,creditcard,bancontact. Leave blank to let Mollie show everything enabled on your account."
+msgstr "ID способов Mollie через запятую, например ideal,creditcard,bancontact. Оставьте пустым, чтобы Mollie показал всё, что включено в вашем аккаунте."
+
+#: src/class-mollie-gateway.php:82
+msgid "Payment page language"
+msgstr "Язык страницы оплаты"
+
+#: src/class-mollie-gateway.php:85
+msgid "Let Mollie decide from the shopper’s browser"
+msgstr "Пусть Mollie выберет по браузеру покупателя"
+
+#: src/class-mollie-gateway.php:86
+msgid "English"
+msgstr "Английский"
+
+#: src/class-mollie-gateway.php:87
+msgid "Dutch"
+msgstr "Нидерландский"
+
+#: src/class-mollie-gateway.php:88
+msgid "German"
+msgstr "Немецкий"
+
+#: src/class-mollie-gateway.php:89
+msgid "French"
+msgstr "Французский"
+
+#: src/class-mollie-gateway.php:90
+msgid "Spanish"
+msgstr "Испанский"
+
+#: src/class-mollie-gateway.php:91
+msgid "Italian"
+msgstr "Итальянский"
+
+#: src/class-mollie-gateway.php:92
+msgid "Portuguese"
+msgstr "Португальский"
+
+#: src/class-mollie-gateway.php:93
+msgid "Polish"
+msgstr "Польский"
+
+#: src/class-mollie-gateway.php:94
+msgid "Swedish"
+msgstr "Шведский"
+
+#: src/class-mollie-gateway.php:95
+msgid "Danish"
+msgstr "Датский"
+
+#: src/class-mollie-gateway.php:96
+msgid "Norwegian"
+msgstr "Норвежский"
+
+#: src/class-mollie-gateway.php:97
+msgid "Finnish"
+msgstr "Финский"
+
+#: src/class-mollie-gateway.php:129
+msgid "This doesn’t look like a Mollie API key. It starts with test_ or live_."
+msgstr "Это не похоже на API-ключ Mollie. Он начинается с test_ или live_."
+
+#. translators: 1: order number, 2: store name.
+#: src/class-mollie-gateway.php:149
+#, php-format
+msgid "Order #%1$s – %2$s"
+msgstr "Заказ № %1$s – %2$s"
+
+#. translators: %s: Mollie error.
+#: src/class-mollie-gateway.php:185
+#, php-format
+msgid "Mollie couldn’t start the payment: %s"
+msgstr "Mollie не удалось начать платёж: %s"
+
+#: src/class-mollie-gateway.php:186
+msgid "We couldn’t start the Mollie payment. You haven’t been charged. Please try again."
+msgstr "Не удалось начать платёж через Mollie. Деньги не списаны. Попробуйте ещё раз."
+
+#: src/class-mollie-gateway.php:198
+msgid "Mollie created a payment but returned no payment page."
+msgstr "Mollie создал платёж, но не вернул страницу оплаты."
+
+#: src/class-mollie-gateway.php:199
+msgid "We couldn’t open the Mollie payment page. You haven’t been charged."
+msgstr "Не удалось открыть страницу оплаты Mollie. Деньги не списаны."
+
+#. translators: %s: Mollie payment ID.
+#: src/class-mollie-gateway.php:206
+#, php-format
+msgid "Sent to Mollie (payment %s)."
+msgstr "Отправлено в Mollie (платёж %s)."
+
+#: src/class-mollie-gateway.php:274
+msgid "This order has no Mollie payment to refund."
+msgstr "У этого заказа нет платежа Mollie для возврата."
+
+#. translators: %s: Mollie error.
+#: src/class-mollie-gateway.php:291
+#, php-format
+msgid "Mollie refused the refund: %s"
+msgstr "Mollie отклонил возврат: %s"
+
+#: src/class-mollie-gateway.php:319
+msgid "There is no saved Mollie mandate for this subscription."
+msgstr "Для этой подписки нет сохранённого мандата Mollie."
+
+#. translators: %s: order number.
+#: src/class-mollie-gateway.php:332
+#, php-format
+msgid "Renewal order #%s"
+msgstr "Заказ на продление № %s"
+
+#: src/class-mollie-gateway.php:348
+msgid "We couldn’t reach Mollie."
+msgstr "Не удалось связаться с Mollie."
+
+#: src/class-mollie-gateway.php:380
+msgid "Mollie couldn’t charge the saved payment method."
+msgstr "Mollie не смог списать оплату с сохранённого способа."
+
+#: src/class-mollie-gateway.php:390
+msgid "Mollie refused the renewal charge."
+msgstr "Mollie отклонил списание за продление."
+
+#. translators: %s: Mollie status.
+#: src/class-mollie-gateway.php:433
+#, php-format
+msgid "Mollie reports the payment %s."
+msgstr "Mollie сообщает о статусе платежа: %s."
+
+#: src/class-mollie-gateway.php:442
+msgid "Mollie declined the renewal charge."
+msgstr "Mollie отклонил списание за продление."
+
+#: src/class-mollie-gateway.php:459
+msgid "Mollie returned no mandate for this payment; renewals will be paid by link."
+msgstr "Mollie не вернул мандат для этого платежа; продления будут оплачиваться по ссылке."
+
+#: src/class-mollie-gateway.php:463
+msgid "Saved Mollie mandate"
+msgstr "Сохранённый мандат Mollie"
+
+#. translators: 1: account holder, 2: masked account.
+#: src/class-mollie-gateway.php:469
+#, php-format
+msgid "%1$s – %2$s"
+msgstr "%1$s – %2$s"
+
+#. translators: %s: Mollie error.
+#: src/class-mollie-gateway.php:532
+#, php-format
+msgid "Couldn’t create a Mollie customer to save the payment method (%s); renewals will be paid by link."
+msgstr "Не удалось создать клиента Mollie для сохранения способа оплаты (%s); продления будут оплачиваться по ссылке."
+
+#: src/manifest-strings.php:11
+msgid "Take payments with Mollie: cards, iDEAL, Bancontact, SEPA, Klarna, PayPal and more, on Mollie's own payment page."
+msgstr "Принимайте платежи через Mollie: карты, iDEAL, Bancontact, SEPA, Klarna, PayPal и другие — на собственной странице оплаты Mollie."
